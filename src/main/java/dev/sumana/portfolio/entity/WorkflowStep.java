@@ -1,4 +1,4 @@
-package dev.sumana.portfolio.step;
+package dev.sumana.portfolio.entity;
 import jakarta.persistence.*;
 import java.time.Instant;
 @Entity

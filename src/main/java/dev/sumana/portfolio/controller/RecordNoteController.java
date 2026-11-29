@@ -1,9 +1,11 @@
-package dev.sumana.portfolio.notes;
+package dev.sumana.portfolio.controller;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import java.util.List;
+import dev.sumana.portfolio.entity.RecordNote;
+import dev.sumana.portfolio.service.RecordNoteService;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
