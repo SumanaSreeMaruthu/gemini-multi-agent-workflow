@@ -1,4 +1,7 @@
-package dev.sumana.portfolio.notes;
+package dev.sumana.portfolio.test;
+import dev.sumana.portfolio.entity.RecordNote;
+import dev.sumana.portfolio.repository.RecordNoteRepository;
+import dev.sumana.portfolio.service.RecordNoteService;
 
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.*;
